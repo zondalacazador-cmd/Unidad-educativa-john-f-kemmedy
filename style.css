@@ -1,0 +1,401 @@
+
+/* =====================================
+   COLORES INSTITUCIONALES
+===================================== */
+
+:root {
+    --azul-principal: #142D4E;
+    --azul-secundario: #1E426B;
+    --azul-hover: #285783;
+
+    --rojo-principal: #B8323C;
+    --rojo-hover: #982832;
+
+    --blanco: #FFFFFF;
+    --fondo: #EAF0F6;
+
+    --texto: #26384B;
+    --texto-secundario: #65778A;
+
+    --borde: #D8E1EA;
+
+    --verde: #27836B;
+    --amarillo: #C18A32;
+
+    --sombra: 0 4px 15px rgba(20, 45, 78, 0.09);
+}
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* =====================================
+   ENCABEZADO INSTITUCIONAL
+===================================== */
+
+.banner {
+    background: var(--azul-principal);
+    color: var(--blanco);
+    padding: 30px 8%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 5px solid var(--rojo-principal);
+}
+
+.banner-logo {
+    flex-shrink: 0;
+}
+
+.banner-logo img {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    background: var(--blanco);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.banner-contenido h1 {
+    font-size: 27px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.banner-contenido h2 {
+    font-size: 19px;
+    color: #DCE8F5;
+    margin-bottom: 8px;
+}
+
+.banner-contenido p {
+    font-size: 14px;
+    color: #E4EAF1;
+}
+
+/* =====================================
+   BARRA DE NAVEGACIÓN
+===================================== */
+
+.menu {
+    background-color: var(--blanco);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 20px;
+    box-shadow: var(--sombra);
+    border-bottom: 1px solid var(--borde);
+}
+
+.menu button {
+    background: transparent;
+    color: var(--azul-principal);
+    border: none;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.menu button:hover {
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+}
+
+
+/* SECCIÓN DE VIDEO INFORMATIVO */
+
+.video-informativo {
+    margin: 40px auto;
+    padding: 25px;
+    max-width: 900px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+
+.video-informativo h2 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+.video-informativo p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.video-contenedor {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-contenedor iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.pagina {
+    display: none;
+}
+
+.pagina.activa {
+    display: block;
+}
+
+/* =====================================
+   TÍTULOS Y TEXTOS
+===================================== */
+
+h2 {
+    color: var(--azul-principal);
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: var(--azul-secundario);
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   TARJETAS Y SECCIONES
+===================================== */
+
+.tarjeta,
+.card,
+.seccion {
+    background-color: var(--blanco);
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borde);
+}
+
+/* =====================================
+   GUÍA TÉCNICA
+===================================== */
+
+.niveles,
+.tipos-mantenimiento {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.nivel,
+.tipo {
+    background-color: var(--blanco);
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    border-top: 4px solid var(--azul-principal);
+}
+
+/* Niveles de prioridad */
+
+.bajo {
+    border-top-color: var(--verde);
+}
+
+.medio {
+    border-top-color: var(--amarillo);
+}
+
+.alto {
+    border-top-color: var(--rojo-principal);
+}
+
+/* =====================================
+   FORMULARIOS
+===================================== */
+
+form {
+    background-color: var(--blanco);
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borde);
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: var(--azul-principal);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    background-color: #FAFCFE;
+    color: var(--texto);
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--azul-secundario);
+    box-shadow: 0 0 0 3px rgba(30, 66, 107, 0.12);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+button {
+    font-family: inherit;
+}
+
+form button,
+#resultado button {
+    background-color: var(--rojo-principal);
+    color: var(--blanco);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover,
+#resultado button:hover {
+    background-color: var(--rojo-hover);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   COMENTARIOS Y SUGERENCIAS
+===================================== */
+
+#listaComentarios {
+    margin-top: 20px;
+}
+
+#listaComentarios > div {
+    background-color: var(--blanco);
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--rojo-principal);
+    border-radius: 6px;
+    box-shadow: var(--sombra);
+}
+
+/* =====================================
+   RESULTADOS DEL FORMULARIO
+===================================== */
+
+#resultado {
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+footer {
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    border-top: 5px solid var(--rojo-principal);
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* =====================================
+   DISEÑO RESPONSIVO
+===================================== */
+
+@media (max-width: 768px) {
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .banner-contenido h1 {
+        font-size: 21px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu button {
+        width: 100%;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .niveles,
+    .tipos-mantenimiento {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Mantenimiento</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="banner">
+
+        <div class="banner-logo">
+            <img
+                src="https://files.catbox.moe/ouitt3.jpg"
+                alt="Logo Unidad Educativa John F. Kennedy">
+        </div>
+
+        <div class="banner-contenido">
+
+            <h1>UNIDAD EDUCATIVA JOHN F. KENNEDY</h1>
+
+            <h2>Área de Laboratorio</h2>
+
+            <p>
+                Sistema de gestión de mantenimiento y reportes
+            </p>
+
+            <p>
+                Plataforma institucional para la gestión,
+                seguimiento y solicitud de mantenimiento.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav class="menu">
+
+        <button type="button" onclick="mostrarPagina('inicio')">
+            Inicio
+        </button>
+
+        <button type="button" onclick="mostrarPagina('guia-tecnica')">
+            Guía técnica
+        </button>
+
+        <button type="button" onclick="mostrarPagina('solicitud')">
+            Solicitudes
+        </button>
+
+    </nav>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+
+        <!-- PÁGINA DE INICIO -->
+
+        <section id="inicio" class="pagina activa">
+
+            <div class="contenedor">
+
+                <div class="tarjetas">
+
+                    <div class="tarjeta">
+
+                        <h3>Nuestro propósito</h3>
+
+                        <p>
+                            Facilitar la comunicación entre
+                            estudiantes, docentes y responsables
+                            del laboratorio mediante reportes
+                            y solicitudes de mantenimiento.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECCIÓN DE COMENTARIOS -->
+
+                <section class="comentarios">
+
+                    <h2>Deja tu comentario</h2>
+
+                    <p>
+                        Comparte tu opinión, sugerencia o experiencia
+                        sobre el área de laboratorio.
+                    </p>
+
+                    <form id="formComentarios">
+
+                        <label for="nombreComentario">
+                            Tu nombre:
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombreComentario"
+                            placeholder="Ingresa tu nombre"
+                            maxlength="80"
+                            required
+                        >
+
+                        <label for="textoComentario">
+                            Comentario:
+                        </label>
+
+                        <textarea
+                            id="textoComentario"
+                            placeholder="Escribe tu comentario..."
+                            maxlength="1000"
+                            required
+                        ></textarea>
+
+                        <button type="submit" id="publicar">
+                            Publicar comentario
+                        </button>
+
+                    </form>
+
+                    <p id="mensajeComentario" aria-live="polite"></p>
+
+                </section>
+
+            </div>
+
+        </section>
+		
+		
+				<!-- SECCIÓN DE VIDEO INFORMATIVO -->
+
+				<section class="video-informativo">
+
+					<h2>Video informativo</h2>
+
+					<p>
+						Observa el siguiente video para conocer más
+						sobre el mantenimiento y cuidado de los equipos.
+					</p>
+
+					<div class="video-contenedor">
+
+						<iframe
+							src="https://www.youtube.com/embed/EdwDxBJtBwA"
+							title="Video informativo de mantenimiento"
+							frameborder="0"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+							referrerpolicy="strict-origin-when-cross-origin"
+							allowfullscreen>
+						</iframe>
+
+					</div>
+
+				</section>
+
+
+
+
+        <!-- GUÍA TÉCNICA -->
+
+        <section id="guia-tecnica" class="pagina">
+
+            <div class="contenedor">
+
+                <h1>Guía técnica de mantenimiento</h1>
+
+                <p class="introduccion">
+                    El mantenimiento permite conservar
+                    los equipos e instalaciones del laboratorio
+                    en condiciones adecuadas para su funcionamiento,
+                    seguridad y durabilidad.
+                </p>
+
+
+                <!-- NIVELES DE MANTENIMIENTO -->
+
+                <h2>Niveles de mantenimiento</h2>
+
+                <div class="tarjetas">
+
+
+                    <!-- NIVEL BAJO -->
+
+                    <div class="tarjeta nivel-bajo">
+
+                        <h3>Nivel bajo</h3>
+
+                        <p>
+                            Corresponde a problemas menores que
+                            no afectan gravemente el funcionamiento
+                            del equipo.
+                        </p>
+
+                        <ul>
+                            <li>Limpieza de equipos.</li>
+                            <li>Revisión de conexiones externas.</li>
+                            <li>Organización del área.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- NIVEL MEDIO -->
+
+                    <div class="tarjeta nivel-medio">
+
+                        <h3>Nivel medio</h3>
+
+                        <p>
+                            Incluye fallas que requieren una
+                            revisión técnica y pueden afectar
+                            parcialmente el funcionamiento.
+                        </p>
+
+                        <ul>
+                            <li>Revisión de componentes.</li>
+                            <li>Problemas de conexión.</li>
+                            <li>Configuración de equipos.</li>
+                        </ul>
+
+                    </div>
+
+
+                    <!-- NIVEL ALTO -->
+
+                    <div class="tarjeta nivel-alto">
+
+                        <h3>Nivel alto</h3>
+
+                        <p>
+                            Son problemas graves que pueden
+                            impedir el funcionamiento del equipo
+                            o representar un riesgo para los usuarios.
+                        </p>
+
+                        <ul>
+                            <li>Daños eléctricos.</li>
+                            <li>Fallas importantes de equipos.</li>
+                            <li>Problemas de seguridad.</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TIPOS DE MANTENIMIENTO -->
+
+                <h2>Tipos de mantenimiento</h2>
+
+                <div class="tarjetas">
+
+
+                    <!-- PREVENTIVO -->
+
+                    <div class="tarjeta">
+
+                        <h3>Preventivo</h3>
+
+                        <p>
+                            Se realiza periódicamente para evitar
+                            posibles fallas antes de que ocurran.
+                        </p>
+
+                        <p>
+                            <strong>Ejemplo:</strong>
+                            limpieza, inspecciones y revisiones
+                            programadas.
+                        </p>
+
+                    </div>
+
+
+                    <!-- CORRECTIVO -->
+
+                    <div class="tarjeta">
+
+                        <h3>Correctivo</h3>
+
+                        <p>
+                            Se aplica cuando un equipo presenta
+                            una falla y necesita ser reparado.
+                        </p>
+
+                        <p>
+                            <strong>Ejemplo:</strong>
+                            reparación de una computadora
+                            que dejó de funcionar.
+                        </p>
+
+                    </div>
+
+
+                    <!-- PREDICTIVO -->
+
+                    <div class="tarjeta">
+
+                        <h3>Predictivo</h3>
+
+                        <p>
+                            Utiliza revisiones y datos para anticipar
+                            posibles fallas en los equipos.
+                        </p>
+
+                        <p>
+                            <strong>Ejemplo:</strong>
+                            seguimiento del rendimiento y temperatura
+                            de equipos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PÁGINA DE SOLICITUDES -->
+
+        <section id="solicitud" class="pagina">
+
+            <div class="contenedor formulario-contenedor">
+
+                <h1>Formulario de solicitudes</h1>
+
+                <p>
+                    Completa los siguientes campos para registrar
+                    un reporte o solicitar mantenimiento.
+                </p>
+
+
+                <form id="formulario">
+
+                    <label for="nombreSolicitante">
+                        Nombre del solicitante:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombreSolicitante"
+                        placeholder="Ingrese su nombre"
+                        required
+                    >
+
+
+                    <label for="curso">
+                        Curso o departamento:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="curso"
+                        placeholder="Ej. Tercero de Bachillerato"
+                        required
+                    >
+
+
+                    <label for="correo">
+                        Correo electrónico:
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        placeholder="ejemplo@institucion.edu"
+                        required
+                    >
+
+
+                    <label for="tipo">
+                        Tipo de solicitud:
+                    </label>
+
+                    <select id="tipo" required>
+
+                        <option value="">
+                            Seleccione una opción
+                        </option>
+
+                        <option>Mantenimiento preventivo</option>
+
+                        <option>Mantenimiento correctivo</option>
+
+                        <option>Mantenimiento predictivo</option>
+
+                        <option>Reporte de daño</option>
+
+                    </select>
+
+
+                    <label for="prioridad">
+                        Nivel de prioridad:
+                    </label>
+
+                    <select id="prioridad" required>
+
+                        <option value="">
+                            Seleccione la prioridad
+                        </option>
+
+                        <option>Bajo</option>
+
+                        <option>Medio</option>
+
+                        <option>Alto</option>
+
+                    </select>
+
+
+                    <label for="equipo">
+                        Equipo o elemento afectado:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="equipo"
+                        placeholder="Ej. Computadora, proyector, mesa..."
+                        required
+                    >
+
+
+                    <label for="descripcion">
+                        Descripción del problema:
+                    </label>
+
+                    <textarea
+                        id="descripcion"
+                        placeholder="Describa detalladamente el problema..."
+                        required
+                    ></textarea>
+
+
+                    <button type="submit">
+                        Enviar solicitud
+                    </button>
+
+                </form>
+
+
+                <div id="resultado"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>
+            © 2026 - Área de Laboratorio |
+            Unidad Educativa John F. Kennedy
+        </p>
+
+    </footer>
+
+
+
+    <!-- ARCHIVO JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
